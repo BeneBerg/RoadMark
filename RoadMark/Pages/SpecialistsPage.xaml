@@ -1,0 +1,153 @@
+﻿<Page x:Class="RoadMark.Pages.SpecialistsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="32">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <DockPanel Grid.Row="0">
+            <StackPanel DockPanel.Dock="Left">
+                <TextBlock Text="Специалисты"
+                           Style="{StaticResource PageTitleStyle}"/>
+
+                <TextBlock Text="Список сотрудников, выполняющих работы по дорожной разметке"
+                           Style="{StaticResource PageSubtitleStyle}"
+                           Margin="0,6,0,0"/>
+            </StackPanel>
+
+            <Button Content="Добавить специалиста"
+                    DockPanel.Dock="Right"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    Click="AddButton_Click"/>
+        </DockPanel>
+
+        <!-- Поиск и фильтры -->
+        <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="14"
+                Padding="18"
+                Margin="0,26,0,18">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="1.4*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox x:Name="SearchTextBox"
+                         Grid.Column="0"
+                         Style="{StaticResource InputTextBoxStyle}"
+                         TextChanged="SearchTextBox_TextChanged"
+                         Margin="0,0,14,0"/>
+
+                <ComboBox x:Name="PositionFilterComboBox"
+                          Grid.Column="1"
+                          Height="40"
+                          DisplayMemberPath="PositionName"
+                          SelectedValuePath="ID"
+                          SelectionChanged="PositionFilterComboBox_SelectionChanged"
+                          Margin="0,0,14,0"/>
+                <ComboBox x:Name="ActivityFilterComboBox"
+                          Grid.Column="2"
+                          Height="40"
+                          SelectionChanged="ActivityFilterComboBox_SelectionChanged"
+                          Margin="0,0,14,0">        
+                    <ComboBoxItem Content="Все специалисты" Tag="All" IsSelected="True"/>
+                    <ComboBoxItem Content="Только активные" Tag="Active"/>
+                    <ComboBoxItem Content="Только неактивные" Tag="Inactive"/>
+                </ComboBox>
+
+                <Button Grid.Column="3"
+                        Content="Обновить"
+                        Style="{StaticResource SecondaryButtonStyle}"
+                        Click="RefreshButton_Click"/>
+            </Grid>
+        </Border>
+
+        <!-- Таблица -->
+        <Border Grid.Row="2"
+                Background="White"
+                CornerRadius="14"
+                Padding="14">
+
+            <DataGrid x:Name="SpecialistsDataGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      CanUserAddRows="False"
+                      HeadersVisibility="Column"
+                      GridLinesVisibility="None"
+                      RowHeight="42"
+                      FontSize="14">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" Width="2.2*"/>
+                    <DataGridTextColumn Header="Телефон" Binding="{Binding Phone}" Width="1.2*"/>
+                    <DataGridTextColumn Header="Должность" Binding="{Binding Position.PositionName}" Width="1.8*"/>
+                    <DataGridTextColumn Header="Стаж"
+                    Binding="{Binding Experience}"
+                    Width="0.6*">
+
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="HorizontalAlignment" Value="Center"/>
+                                <Setter Property="TextAlignment" Value="Center"/>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+
+                        <DataGridTextColumn.HeaderStyle>
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                            </Style>
+                        </DataGridTextColumn.HeaderStyle>
+                    </DataGridTextColumn>
+                    <DataGridCheckBoxColumn Header="Активен" Binding="{Binding IsActive}" Width="0.7*" />
+                    <DataGridTemplateColumn Header="Действия" Width="1.7*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center">
+
+                                    <Button Content="Изменить"
+                        Width="86"
+                        Height="30"
+                        Margin="0,0,8,0"
+                        Style="{StaticResource SmallSecondaryButtonStyle}"
+                        Click="EditButton_Click"/>
+
+                                    <Button Width="105"
+                        Height="30"
+                        Click="ChangeActiveStatusButton_Click">
+                                        <Button.Style>
+                                            <Style TargetType="Button"
+                               BasedOn="{StaticResource SmallDangerButtonStyle}">
+                                                <Setter Property="Content" Value="Исключить"/>
+
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding IsActive}" Value="False">
+                                                        <Setter Property="Content" Value="Вернуть"/>
+                                                        <Setter Property="Background" Value="#DCFCE7"/>
+                                                        <Setter Property="Foreground" Value="#166534"/>
+                                                        <Setter Property="BorderBrush" Value="#86EFAC"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Button.Style>
+                                    </Button>
+
+                                </StackPanel>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+                
+            </DataGrid>
+        </Border>
+    </Grid>
+</Page>

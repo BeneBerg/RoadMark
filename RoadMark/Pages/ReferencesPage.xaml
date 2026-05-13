@@ -1,0 +1,184 @@
+﻿<Page x:Class="RoadMark.Pages.ReferencesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="32">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Справочники"
+                       Style="{StaticResource PageTitleStyle}"/>
+
+            <TextBlock Text="Управление должностями специалистов и видами дорожной разметки"
+                       Style="{StaticResource PageSubtitleStyle}"
+                       Margin="0,6,0,24"/>
+        </StackPanel>
+
+        <!-- Вкладки -->
+        <TabControl Grid.Row="1"
+                    Background="Transparent"
+                    BorderThickness="0">
+
+            <!-- Вкладка должностей -->
+            <TabItem Header="Должности">
+                <Grid Margin="0,18,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Поиск -->
+                    <Border Grid.Row="0"
+                Background="White"
+                CornerRadius="14"
+                Padding="18"
+                Margin="0,0,0,18">
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBox x:Name="PositionSearchTextBox"
+                         Grid.Column="0"
+                         Style="{StaticResource InputTextBoxStyle}"
+                         TextChanged="PositionSearchTextBox_TextChanged"
+                         Margin="0,0,14,0"/>
+
+                            <Button Grid.Column="1"
+                        Content="Обновить"
+                        Style="{StaticResource SecondaryButtonStyle}"
+                        Click="RefreshPositionsButton_Click"/>
+                        </Grid>
+                    </Border>
+
+                    <!-- Таблица должностей -->
+                    <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="14"
+                Padding="14">
+
+                        <DataGrid x:Name="PositionsDataGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      CanUserAddRows="False"
+                      HeadersVisibility="Column"
+                      GridLinesVisibility="None"
+                      RowHeight="42"
+                      FontSize="14">
+
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Название должности"
+                                        Binding="{Binding PositionName}"
+                                        Width="1.5*"/>
+
+                                <DataGridTextColumn Header="Описание"
+                                        Binding="{Binding Description}"
+                                        Width="2.5*"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+                </Grid>
+            </TabItem>
+            <!-- Вкладка видов разметки -->
+            <TabItem Header="Виды разметки">
+                <Grid Margin="0,18,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Поиск и кнопки -->
+                    <Border Grid.Row="0"
+                            Background="White"
+                            CornerRadius="14"
+                            Padding="18"
+                            Margin="0,0,0,18">
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2*"/>
+                                <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBox x:Name="MarkingTypeSearchTextBox"
+                                     Grid.Column="0"
+                                     Style="{StaticResource InputTextBoxStyle}"
+                                     TextChanged="MarkingTypeSearchTextBox_TextChanged"
+                                     Margin="0,0,14,0"/>
+
+                            <Button Grid.Column="1"
+                                    Content="Добавить вид"
+                                    Style="{StaticResource PrimaryButtonStyle}"
+                                    Margin="0,0,12,0"
+                                    Click="AddMarkingTypeButton_Click"/>
+
+                            <Button Grid.Column="2"
+                                    Content="Обновить"
+                                    Style="{StaticResource SecondaryButtonStyle}"
+                                    Click="RefreshMarkingTypesButton_Click"/>
+                        </Grid>
+                    </Border>
+
+                    <!-- Таблица видов разметки -->
+                    <Border Grid.Row="1"
+                            Background="White"
+                            CornerRadius="14"
+                            Padding="14">
+
+                        <DataGrid x:Name="MarkingTypesDataGrid"
+                                  AutoGenerateColumns="False"
+                                  IsReadOnly="True"
+                                  CanUserAddRows="False"
+                                  HeadersVisibility="Column"
+                                  GridLinesVisibility="None"
+                                  RowHeight="42"
+                                  FontSize="14">
+
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Вид разметки"
+                                                    Binding="{Binding TypeName}"
+                                                    Width="1.5*"/>
+
+                                <DataGridTextColumn Header="Описание"
+                                                    Binding="{Binding Description}"
+                                                    Width="2.5*"/>
+
+                                <DataGridTemplateColumn Header="Действия" Width="1.4*">
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal"
+                                                        HorizontalAlignment="Center">
+
+                                                <Button Content="Изменить"
+                                                        Width="86"
+                                                        Height="30"
+                                                        Margin="0,0,8,0"
+                                                        Style="{StaticResource SmallSecondaryButtonStyle}"
+                                                        Click="EditMarkingTypeButton_Click"/>
+
+                                                <Button Content="Удалить"
+                                                        Width="76"
+                                                        Height="30"
+                                                        Style="{StaticResource SmallDangerButtonStyle}"
+                                                        Click="DeleteMarkingTypeButton_Click"/>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+        </TabControl>
+    </Grid>
+</Page>

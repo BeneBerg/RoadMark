@@ -1,0 +1,210 @@
+﻿<Page x:Class="RoadMark.Pages.DashboardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="32">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Главная"
+                       Style="{StaticResource PageTitleStyle}"/>
+
+            <TextBlock Text="Краткая информация о специалистах, объектах и заданиях"
+                       Style="{StaticResource PageSubtitleStyle}"
+                       Margin="0,6,0,28"/>
+        </StackPanel>
+
+        <!-- Карточки статистики -->
+        <UniformGrid Grid.Row="1"
+                     Columns="4"
+                     Rows="2"
+                     Margin="0,0,0,26">
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,16">
+                <StackPanel>
+                    <TextBlock Text="Всего специалистов"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="SpecialistsCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,16">
+                <StackPanel>
+                    <TextBlock Text="Участвуют в работах"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="ActiveSpecialistsCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,16">
+                <StackPanel>
+                    <TextBlock Text="Объекты"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="RoadObjectsCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,0,16">
+                <StackPanel>
+                    <TextBlock Text="Все задания"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="WorkTasksCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,0">
+                <StackPanel>
+                    <TextBlock Text="Задания сегодня"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="TodayTasksCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,0">
+                <StackPanel>
+                    <TextBlock Text="В работе"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="InProgressTasksCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20" Margin="0,0,16,0">
+                <StackPanel>
+                    <TextBlock Text="Выполнено"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="CompletedTasksCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="White" CornerRadius="14" Padding="20">
+                <StackPanel>
+                    <TextBlock Text="Запланировано"
+                               Foreground="{StaticResource MutedTextBrush}"
+                               FontSize="14"/>
+                    <TextBlock x:Name="PlannedTasksCountTextBlock"
+                               Text="0"
+                               Foreground="{StaticResource TextBrush}"
+                               FontSize="32"
+                               FontWeight="Bold"
+                               Margin="0,8,0,0"/>
+                </StackPanel>
+            </Border>
+        </UniformGrid>
+
+        <!-- Ближайшие задания -->
+        <Border Grid.Row="2"
+                Background="White"
+                CornerRadius="14"
+                Padding="18">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <DockPanel Grid.Row="0"
+                           Margin="0,0,0,14">
+
+                    <StackPanel DockPanel.Dock="Left">
+                        <TextBlock Text="Ближайшие задания"
+                                   FontSize="20"
+                                   FontWeight="SemiBold"
+                                   Foreground="{StaticResource TextBrush}"/>
+
+                        <TextBlock Text="Задания, запланированные на ближайшие даты"
+                                   FontSize="14"
+                                   Foreground="{StaticResource MutedTextBrush}"
+                                   Margin="0,4,0,0"/>
+                    </StackPanel>
+
+                    <Button Content="Обновить"
+                            DockPanel.Dock="Right"
+                            Style="{StaticResource SecondaryButtonStyle}"
+                            Click="RefreshButton_Click"/>
+                </DockPanel>
+
+                <DataGrid x:Name="UpcomingTasksDataGrid"
+                          Grid.Row="1"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          CanUserAddRows="False"
+                          HeadersVisibility="Column"
+                          GridLinesVisibility="None"
+                          RowHeight="42"
+                          FontSize="14">
+
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Дата"
+                                            Binding="{Binding TaskDate, StringFormat=dd.MM.yyyy}"
+                                            Width="0.8*"/>
+
+                        <DataGridTextColumn Header="Время"
+                                            Binding="{Binding TimeRange}"
+                                            Width="0.8*"/>
+
+                        <DataGridTextColumn Header="Объект"
+                                            Binding="{Binding RoadObjectName}"
+                                            Width="1.6*"/>
+
+                        <DataGridTextColumn Header="Статус"
+                                            Binding="{Binding StatusName}"
+                                            Width="1*"/>
+
+                        <DataGridTextColumn Header="Специалисты"
+                                            Binding="{Binding SpecialistsText}"
+                                            Width="2*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

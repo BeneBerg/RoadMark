@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="2a67b55554d7495f934fada4de4d60b3" Name="Diagram1">
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.MarkingType" Width="1.5" PointX="0.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.ObjectStatus" Width="1.5" PointX="0.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.Position" Width="1.5" PointX="3" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.RoadObject" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.Specialist" Width="1.5" PointX="5.25" PointY="9" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.User" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.WorkTask" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.WorkTaskSpecialist" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="RoadMarkingManagementModel.WorkTaskStatus" Width="1.5" PointX="3" PointY="5.75" IsExpanded="true" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_RoadObjects_MarkingTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_RoadObjects_ObjectStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_Specialists_Positions" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_WorkTasks_RoadObjects" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_WorkTaskSpecialists_Specialists" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_WorkTasks_WorkTaskStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="RoadMarkingManagementModel.FK_WorkTaskSpecialists_WorkTasks" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

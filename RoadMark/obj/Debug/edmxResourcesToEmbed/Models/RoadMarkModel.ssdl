@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище RoadMarkingManagementModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="MarkingTypes">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TypeName" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="300" />
+  </EntityType>
+  <EntityType Name="ObjectStatuses">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StatusName" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Positions">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PositionName" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="300" />
+  </EntityType>
+  <EntityType Name="RoadObjects">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ObjectName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Address" Type="nvarchar" MaxLength="250" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="MarkingTypeID" Type="int" Nullable="false" />
+    <Property Name="StatusID" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="date" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Specialists">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Surname" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="FirstName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Patronymic" Type="nvarchar" MaxLength="50" />
+    <Property Name="Phone" Type="nvarchar" MaxLength="20" />
+    <Property Name="PositionID" Type="int" Nullable="false" />
+    <Property Name="Experience" Type="int" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="Notes" Type="nvarchar" MaxLength="300" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Login" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Password" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Surname" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="FirstName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Patronymic" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="WorkTasks">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RoadObjectID" Type="int" Nullable="false" />
+    <Property Name="TaskDate" Type="date" Nullable="false" />
+    <Property Name="StartTime" Type="time" Precision="7" Nullable="false" />
+    <Property Name="EndTime" Type="time" Precision="7" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="StatusID" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="WorkTaskSpecialists">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="WorkTaskID" Type="int" Nullable="false" />
+    <Property Name="SpecialistID" Type="int" Nullable="false" />
+    <Property Name="Comment" Type="nvarchar" MaxLength="300" />
+  </EntityType>
+  <EntityType Name="WorkTaskStatuses">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="StatusName" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_RoadObjects_MarkingTypes">
+    <End Role="MarkingTypes" Type="Self.MarkingTypes" Multiplicity="1" />
+    <End Role="RoadObjects" Type="Self.RoadObjects" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="MarkingTypes">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RoadObjects">
+        <PropertyRef Name="MarkingTypeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_RoadObjects_ObjectStatuses">
+    <End Role="ObjectStatuses" Type="Self.ObjectStatuses" Multiplicity="1" />
+    <End Role="RoadObjects" Type="Self.RoadObjects" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ObjectStatuses">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="RoadObjects">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Specialists_Positions">
+    <End Role="Positions" Type="Self.Positions" Multiplicity="1" />
+    <End Role="Specialists" Type="Self.Specialists" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Positions">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="Specialists">
+        <PropertyRef Name="PositionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_WorkTasks_RoadObjects">
+    <End Role="RoadObjects" Type="Self.RoadObjects" Multiplicity="1" />
+    <End Role="WorkTasks" Type="Self.WorkTasks" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="RoadObjects">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="WorkTasks">
+        <PropertyRef Name="RoadObjectID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_WorkTasks_WorkTaskStatuses">
+    <End Role="WorkTaskStatuses" Type="Self.WorkTaskStatuses" Multiplicity="1" />
+    <End Role="WorkTasks" Type="Self.WorkTasks" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="WorkTaskStatuses">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="WorkTasks">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_WorkTaskSpecialists_Specialists">
+    <End Role="Specialists" Type="Self.Specialists" Multiplicity="1" />
+    <End Role="WorkTaskSpecialists" Type="Self.WorkTaskSpecialists" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Specialists">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="WorkTaskSpecialists">
+        <PropertyRef Name="SpecialistID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_WorkTaskSpecialists_WorkTasks">
+    <End Role="WorkTasks" Type="Self.WorkTasks" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="WorkTaskSpecialists" Type="Self.WorkTaskSpecialists" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="WorkTasks">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="WorkTaskSpecialists">
+        <PropertyRef Name="WorkTaskID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище RoadMarkingManagementModelContainer">
+    <EntitySet Name="MarkingTypes" EntityType="Self.MarkingTypes" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ObjectStatuses" EntityType="Self.ObjectStatuses" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Positions" EntityType="Self.Positions" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RoadObjects" EntityType="Self.RoadObjects" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Specialists" EntityType="Self.Specialists" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="WorkTasks" EntityType="Self.WorkTasks" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="WorkTaskSpecialists" EntityType="Self.WorkTaskSpecialists" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="WorkTaskStatuses" EntityType="Self.WorkTaskStatuses" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_RoadObjects_MarkingTypes" Association="Self.FK_RoadObjects_MarkingTypes">
+      <End Role="MarkingTypes" EntitySet="MarkingTypes" />
+      <End Role="RoadObjects" EntitySet="RoadObjects" />
+    </AssociationSet>
+    <AssociationSet Name="FK_RoadObjects_ObjectStatuses" Association="Self.FK_RoadObjects_ObjectStatuses">
+      <End Role="ObjectStatuses" EntitySet="ObjectStatuses" />
+      <End Role="RoadObjects" EntitySet="RoadObjects" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Specialists_Positions" Association="Self.FK_Specialists_Positions">
+      <End Role="Positions" EntitySet="Positions" />
+      <End Role="Specialists" EntitySet="Specialists" />
+    </AssociationSet>
+    <AssociationSet Name="FK_WorkTasks_RoadObjects" Association="Self.FK_WorkTasks_RoadObjects">
+      <End Role="RoadObjects" EntitySet="RoadObjects" />
+      <End Role="WorkTasks" EntitySet="WorkTasks" />
+    </AssociationSet>
+    <AssociationSet Name="FK_WorkTasks_WorkTaskStatuses" Association="Self.FK_WorkTasks_WorkTaskStatuses">
+      <End Role="WorkTaskStatuses" EntitySet="WorkTaskStatuses" />
+      <End Role="WorkTasks" EntitySet="WorkTasks" />
+    </AssociationSet>
+    <AssociationSet Name="FK_WorkTaskSpecialists_Specialists" Association="Self.FK_WorkTaskSpecialists_Specialists">
+      <End Role="Specialists" EntitySet="Specialists" />
+      <End Role="WorkTaskSpecialists" EntitySet="WorkTaskSpecialists" />
+    </AssociationSet>
+    <AssociationSet Name="FK_WorkTaskSpecialists_WorkTasks" Association="Self.FK_WorkTaskSpecialists_WorkTasks">
+      <End Role="WorkTasks" EntitySet="WorkTasks" />
+      <End Role="WorkTaskSpecialists" EntitySet="WorkTaskSpecialists" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

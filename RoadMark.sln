@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoadMark", "RoadMark\RoadMark.csproj", "{52A253BA-2C7D-496F-A258-B740F47FE69A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoadMark.Tests", "RoadMark.Tests\RoadMark.Tests.csproj", "{9AEC79F0-4D81-41D2-9644-97ECC81F679A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52A253BA-2C7D-496F-A258-B740F47FE69A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52A253BA-2C7D-496F-A258-B740F47FE69A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52A253BA-2C7D-496F-A258-B740F47FE69A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52A253BA-2C7D-496F-A258-B740F47FE69A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9AEC79F0-4D81-41D2-9644-97ECC81F679A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AEC79F0-4D81-41D2-9644-97ECC81F679A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AEC79F0-4D81-41D2-9644-97ECC81F679A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AEC79F0-4D81-41D2-9644-97ECC81F679A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {424D5B71-77FB-45A4-B19D-B719645DFDF7}
+	EndGlobalSection
+EndGlobal

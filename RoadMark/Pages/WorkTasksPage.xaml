@@ -1,0 +1,138 @@
+﻿<Page x:Class="RoadMark.Pages.WorkTasksPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="32">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <DockPanel Grid.Row="0">
+            <StackPanel DockPanel.Dock="Left">
+                <TextBlock Text="Задания"
+                           Style="{StaticResource PageTitleStyle}"/>
+
+                <TextBlock Text="Планирование и контроль работ по дорожной разметке"
+                           Style="{StaticResource PageSubtitleStyle}"
+                           Margin="0,6,0,0"/>
+            </StackPanel>
+
+            <Button Content="Добавить задание"
+                    DockPanel.Dock="Right"
+                    Style="{StaticResource PrimaryButtonStyle}"
+                    Click="AddWorkTaskButton_Click"/>
+        </DockPanel>
+
+        <!-- Поиск и фильтры -->
+        <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="14"
+                Padding="18"
+                Margin="0,26,0,18">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="1.5*"/>
+                    <ColumnDefinition Width="1.2*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox x:Name="SearchTextBox"
+                         Grid.Column="0"
+                         Style="{StaticResource InputTextBoxStyle}"
+                         TextChanged="SearchTextBox_TextChanged"
+                         Margin="0,0,14,0"/>
+
+                <ComboBox x:Name="RoadObjectFilterComboBox"
+                          Grid.Column="1"
+                          DisplayMemberPath="ObjectName"
+                          SelectedValuePath="ID"
+                          SelectionChanged="RoadObjectFilterComboBox_SelectionChanged"
+                          Margin="0,0,14,0"/>
+
+                <ComboBox x:Name="StatusFilterComboBox"
+                          Grid.Column="2"
+                          DisplayMemberPath="StatusName"
+                          SelectedValuePath="ID"
+                          SelectionChanged="StatusFilterComboBox_SelectionChanged"
+                          Margin="0,0,14,0"/>
+
+                <Button Grid.Column="3"
+                        Content="Обновить"
+                        Style="{StaticResource SecondaryButtonStyle}"
+                        Click="RefreshButton_Click"/>
+            </Grid>
+        </Border>
+
+        <!-- Таблица -->
+        <Border Grid.Row="2"
+                Background="White"
+                CornerRadius="14"
+                Padding="14">
+
+            <DataGrid x:Name="WorkTasksDataGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      CanUserAddRows="False"
+                      HeadersVisibility="Column"
+                      GridLinesVisibility="None"
+                      RowHeight="46"
+                      FontSize="14">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Объект"
+                                        Binding="{Binding RoadObjectName}"
+                                        Width="1.7*"/>
+
+                    <DataGridTextColumn Header="Дата"
+                                        Binding="{Binding TaskDate, StringFormat=dd.MM.yyyy}"
+                                        Width="0.8*"/>
+
+                    <DataGridTextColumn Header="Начало"
+                                        Binding="{Binding StartTime}"
+                                        Width="0.7*"/>
+
+                    <DataGridTextColumn Header="Окончание"
+                                        Binding="{Binding EndTime}"
+                                        Width="0.8*"/>
+
+                    <DataGridTextColumn Header="Статус"
+                                        Binding="{Binding StatusName}"
+                                        Width="1*"/>
+
+                    <DataGridTextColumn Header="Специалисты"
+                                        Binding="{Binding SpecialistsText}"
+                                        Width="2*"/>
+
+                    <DataGridTemplateColumn Header="Действия" Width="1.5*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal"
+                                            HorizontalAlignment="Center">
+
+                                    <Button Content="Изменить"
+                                            Width="86"
+                                            Height="30"
+                                            Margin="0,0,8,0"
+                                            Style="{StaticResource SmallSecondaryButtonStyle}"
+                                            Click="EditWorkTaskButton_Click"/>
+
+                                    <Button Content="Удалить"
+                                            Width="76"
+                                            Height="30"
+                                            Style="{StaticResource SmallDangerButtonStyle}"
+                                            Click="DeleteWorkTaskButton_Click"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Page>
