@@ -34,6 +34,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logo.ico</ApplicationIcon>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
@@ -164,10 +167,6 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="Windows\AddSpecialistWindow.xaml">
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
     <Page Include="Windows\AddWorkTaskWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -272,9 +271,6 @@
     <Compile Include="Windows\AddRoadObjectWindow.xaml.cs">
       <DependentUpon>AddRoadObjectWindow.xaml</DependentUpon>
     </Compile>
-    <Compile Include="Windows\AddSpecialistWindow.xaml.cs">
-      <DependentUpon>AddSpecialistWindow.xaml</DependentUpon>
-    </Compile>
     <Compile Include="Windows\AddWorkTaskWindow.xaml.cs">
       <DependentUpon>AddWorkTaskWindow.xaml</DependentUpon>
     </Compile>
@@ -333,6 +329,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="logo.ico" />
     <Content Include="Models\RoadMarkModel.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <DependentUpon>RoadMarkModel.edmx</DependentUpon>

@@ -190,52 +190,6 @@ namespace RoadMark.Pages
             }
         }
 
-        private void DeleteWorkTaskButton_Click(object sender, RoutedEventArgs e)
-        {
-            Button button = sender as Button;
-
-            if (button == null)
-                return;
-
-            WorkTask selectedTask = button.DataContext as WorkTask;
-
-            if (selectedTask == null)
-            {
-                MessageHelper.ShowError("Не удалось определить выбранное задание.");
-                return;
-            }
-
-            bool confirmed = MessageHelper.ShowConfirm(
-                "Вы действительно хотите удалить выбранное задание?\n\n" +
-                selectedTask.RoadObjectName + " от " + selectedTask.TaskDate.ToString("dd.MM.yyyy"));
-
-            if (!confirmed)
-                return;
-
-            try
-            {
-                using (var db = new RoadMarkingManagementEntities())
-                {
-                    var task = db.WorkTasks
-                        .FirstOrDefault(t => t.ID == selectedTask.ID);
-
-                    if (task == null)
-                    {
-                        MessageHelper.ShowError("Задание не найдено.");
-                        return;
-                    }
-
-                    db.WorkTasks.Remove(task);
-                    db.SaveChanges();
-                }
-
-                MessageHelper.ShowInfo("Задание успешно удалено.");
-                LoadWorkTasks();
-            }
-            catch (Exception ex)
-            {
-                MessageHelper.ShowError("Ошибка удаления задания:\n" + ex.Message);
-            }
-        }
+       
     }
 }

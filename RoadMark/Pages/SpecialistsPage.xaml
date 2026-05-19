@@ -21,10 +21,7 @@
                            Margin="0,6,0,0"/>
             </StackPanel>
 
-            <Button Content="Добавить специалиста"
-                    DockPanel.Dock="Right"
-                    Style="{StaticResource PrimaryButtonStyle}"
-                    Click="AddButton_Click"/>
+           
         </DockPanel>
 
         <!-- Поиск и фильтры -->

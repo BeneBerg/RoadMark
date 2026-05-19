@@ -118,11 +118,7 @@
                                             Style="{StaticResource SmallSecondaryButtonStyle}"
                                             Click="EditRoadObjectButton_Click"/>
 
-                                    <Button Content="Удалить"
-                                            Width="76"
-                                            Height="30"
-                                            Style="{StaticResource SmallDangerButtonStyle}"
-                                            Click="DeleteRoadObjectButton_Click"/>
+                                   
                                 </StackPanel>
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>

@@ -118,17 +118,7 @@ namespace RoadMark.Pages
             LoadSpecialists();
         }
 
-        private void AddButton_Click(object sender, RoutedEventArgs e)
-        {
-            AddSpecialistWindow window = new AddSpecialistWindow();
-            window.Owner = Window.GetWindow(this);
-            window.ShowDialog();
-
-            if (window.IsSaved)
-            {
-                LoadSpecialists();
-            }
-        }
+       
 
         private void EditButton_Click(object sender, RoutedEventArgs e)
         {

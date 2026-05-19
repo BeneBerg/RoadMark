@@ -122,11 +122,7 @@
                                             Style="{StaticResource SmallSecondaryButtonStyle}"
                                             Click="EditWorkTaskButton_Click"/>
 
-                                    <Button Content="Удалить"
-                                            Width="76"
-                                            Height="30"
-                                            Style="{StaticResource SmallDangerButtonStyle}"
-                                            Click="DeleteWorkTaskButton_Click"/>
+                                   
                                 </StackPanel>
                             </DataTemplate>
                         </DataGridTemplateColumn.CellTemplate>

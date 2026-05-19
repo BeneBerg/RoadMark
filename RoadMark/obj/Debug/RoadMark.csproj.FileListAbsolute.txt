@@ -36,8 +36,6 @@ C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Pages\ReportsPage.bam
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Pages\RoadObjectsPage.baml
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Pages\SpecialistsPage.baml
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Pages\WorkTasksPage.baml
-C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Windows\AddSpecialistWindow.baml
-C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Windows\AddSpecialistWindow.g.cs
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Windows\EditSpecialistWindow.baml
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Windows\EditSpecialistWindow.g.cs
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\obj\Debug\Windows\AddMarkingTypeWindow.baml

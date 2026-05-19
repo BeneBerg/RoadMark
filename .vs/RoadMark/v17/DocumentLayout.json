@@ -3,8 +3,23 @@
   "WorkspaceRootPath": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addworktaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addworktaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|RoadMark||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|c:\\users\\benedict\\source\\repos\\roadmark\\roadmark\\pages\\roadobjectspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\roadobjectspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\roadobjectspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\roadobjectspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\worktaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\worktaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\worktaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\worktaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\specialistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,6 +28,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\specialistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\specialistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addworktaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addworktaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\export\\pdfreportexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,14 +46,6 @@
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\partialclasses\\roadobjectpartial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\worktaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\worktaskspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\worktaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\worktaskspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,7 +54,7 @@
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9AEC79F0-4D81-41D2-9644-97ECC81F679A}|RoadMark.Tests\\RoadMark.Tests.csproj|c:\\users\\benedict\\source\\repos\\roadmark\\roadmark.tests\\validationhelpertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9AEC79F0-4D81-41D2-9644-97ECC81F679A}|RoadMark.Tests\\RoadMark.Tests.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark.tests\\validationhelpertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9AEC79F0-4D81-41D2-9644-97ECC81F679A}|RoadMark.Tests\\RoadMark.Tests.csproj|solutionrelative:roadmark.tests\\validationhelpertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -131,16 +142,8 @@
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addroadobjectwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\roadobjectspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\roadobjectspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addroadobjectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addroadobjectwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\pages\\roadobjectspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\pages\\roadobjectspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addmarkingtypewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -157,14 +160,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addmarkingtypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addmarkingtypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addspecialistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addspecialistwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\addspecialistwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|solutionrelative:roadmark\\windows\\addspecialistwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|C:\\Users\\Benedict\\source\\repos\\RoadMark\\roadmark\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -196,6 +191,9 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RoadMark\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52A253BA-2C7D-496F-A258-B740F47FE69A}|RoadMark\\RoadMark.csproj|c:\\users\\benedict\\source\\repos\\roadmark\\roadmark\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -205,37 +203,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "RoadObjectPartial.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\RoadObjectPartial.cs",
-              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\RoadObjectPartial.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\RoadObjectPartial.cs",
-              "RelativeToolTip": "RoadMark\\PartialClasses\\RoadObjectPartial.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAPAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:07:25.809Z",
+              "DocumentIndex": 0,
+              "Title": "RoadMark",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\RoadMark.csproj",
+              "RelativeDocumentMoniker": "RoadMark\\RoadMark.csproj",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\RoadMark.csproj",
+              "RelativeToolTip": "RoadMark\\RoadMark.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-19T18:04:37.161Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpecialistsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\SpecialistsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Pages\\SpecialistsPage.xaml.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAkwHgAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:32:12.696Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "SpecialistPartial.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\SpecialistPartial.cs",
-              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\SpecialistPartial.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\SpecialistPartial.cs",
-              "RelativeToolTip": "RoadMark\\PartialClasses\\SpecialistPartial.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA9AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:37:00.196Z",
-              "EditorCaption": ""
+              "Title": "WorkTasksPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\WorkTasksPage.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml",
+              "RelativeToolTip": "RoadMark\\Pages\\WorkTasksPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:20:48.933Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "WorkTasksPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\WorkTasksPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Pages\\WorkTasksPage.xaml.cs",
+              "ViewState": "AQIAAKUAAAAAAAAAAAAIwMAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:23:22.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoadObjectsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\RoadObjectsPage.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml",
+              "RelativeToolTip": "RoadMark\\Pages\\RoadObjectsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:20:30.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoadObjectsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
+              "ViewState": "AQIAAKAAAAAAAAAAAAAuwL4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:09:52.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "PdfReportExporter.cs",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Export\\PdfReportExporter.cs",
               "RelativeDocumentMoniker": "RoadMark\\Export\\PdfReportExporter.cs",
@@ -243,407 +286,34 @@
               "RelativeToolTip": "RoadMark\\Export\\PdfReportExporter.cs",
               "ViewState": "AQIAAC4AAAAAAAAAAAAQwLsAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:34:45.191Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T14:34:45.191Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
+              "Title": "AddWorkTaskWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAswH4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:24:22.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "SpecialistsPage.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml",
               "RelativeDocumentMoniker": "RoadMark\\Pages\\SpecialistsPage.xaml",
               "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml",
               "RelativeToolTip": "RoadMark\\Pages\\SpecialistsPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:20:11.175Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-27T12:20:11.175Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SpecialistsPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\SpecialistsPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\SpecialistsPage.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Pages\\SpecialistsPage.xaml.cs",
-              "ViewState": "AQIAAD4AAAAAAAAAAAAgwNwAAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:32:12.696Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AddWorkTaskWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\AddWorkTaskWindow.xaml.cs",
-              "ViewState": "AQIAAFIAAAAAAAAAAAAkwH4AAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:24:22.012Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WorkTasksPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\WorkTasksPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Pages\\WorkTasksPage.xaml.cs",
-              "ViewState": "AQIAAMEAAAAAAAAAAAAcwPAAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:23:22.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "WorkTasksPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\WorkTasksPage.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\WorkTasksPage.xaml",
-              "RelativeToolTip": "RoadMark\\Pages\\WorkTasksPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:20:48.933Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\MainWindow.xaml.cs",
-              "ViewState": "AQIAAAsAAAAAAAAAAAAAwCIAAAA+AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:17:58.111Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "AddRoadObjectWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddRoadObjectWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\AddRoadObjectWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T14:10:15.672Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "EditWorkTaskWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAALAAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:24:58.141Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "MessageHelper.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\MessageHelper.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Helpers\\MessageHelper.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\MessageHelper.cs",
-              "RelativeToolTip": "RoadMark\\Helpers\\MessageHelper.cs",
-              "ViewState": "AQIAABUAAAAAAAAAAAAYwDEAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:26:30.84Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Images\\logo.png",
-              "RelativeDocumentMoniker": "RoadMark\\Images\\logo.png",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Images\\logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
-              "RelativeToolTip": "RoadMark\\Images\\logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
-              "WhenOpened": "2026-04-29T22:53:27.557Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "AddMarkingTypeWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEcAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T13:53:17.504Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:16:58.42Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ValidationHelperTests.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark.Tests\\ValidationHelperTests.cs",
-              "RelativeDocumentMoniker": "RoadMark.Tests\\ValidationHelperTests.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark.Tests\\ValidationHelperTests.cs",
-              "RelativeToolTip": "RoadMark.Tests\\ValidationHelperTests.cs",
-              "ViewState": "AQIAANUBAAAAAAAAAAAkwPwBAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T14:46:09.796Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "EditMarkingTypeWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T13:53:43.465Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "WorkTaskPartial.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\WorkTaskPartial.cs",
-              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\WorkTaskPartial.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\WorkTaskPartial.cs",
-              "RelativeToolTip": "RoadMark\\PartialClasses\\WorkTaskPartial.cs",
-              "ViewState": "AQIAAAoAAAAAAAAAAAAqwCsAAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:22:10.383Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ReportsPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReportsPage.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReportsPage.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReportsPage.xaml",
-              "RelativeToolTip": "RoadMark\\Pages\\ReportsPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:21:46.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ValidationHelper.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\ValidationHelper.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Helpers\\ValidationHelper.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\ValidationHelper.cs",
-              "RelativeToolTip": "RoadMark\\Helpers\\ValidationHelper.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:26:17.839Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "AddRoadObjectWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
-              "ViewState": "AQIAACQAAAAAAAAAAAAgwDYAAAAdAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:10:48.29Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "DashboardPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\DashboardPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Pages\\DashboardPage.xaml.cs",
-              "ViewState": "AQIAACkAAAAAAAAAAAAmwE8AAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:29:08.422Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "EditRoadObjectWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIQAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:13:19.261Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "RoadMarkModel.edmx [Diagram1]",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Models\\RoadMarkModel.edmx",
-              "RelativeDocumentMoniker": "RoadMark\\Models\\RoadMarkModel.edmx",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Models\\RoadMarkModel.edmx [Diagram1]",
-              "RelativeToolTip": "RoadMark\\Models\\RoadMarkModel.edmx [Diagram1]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
-              "WhenOpened": "2026-04-27T12:28:57.602Z",
-              "EditorCaption": " [Diagram1]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ReferencesPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReferencesPage.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml",
-              "RelativeToolTip": "RoadMark\\Pages\\ReferencesPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:22:00.547Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ReferencesPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReferencesPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Pages\\ReferencesPage.xaml.cs",
-              "ViewState": "AQIAADYAAAAAAAAAAAAqwFAAAAAHAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T13:52:20.323Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "NavigationService.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
-              "ToolTip": "C:\\Users\\Benedict\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
-              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
-              "ViewState": "AQIAAFEEAAAAAAAAAAAgwF8EAAAeAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:30:13.363Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "AddSpecialistWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddSpecialistWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddSpecialistWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddSpecialistWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\AddSpecialistWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T12:48:59.284Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "RoadObjectsPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Pages\\RoadObjectsPage.xaml.cs",
-              "ViewState": "AQIAAJ4AAAAAAAAAAAArwLMAAAAMAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T14:09:52.981Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "EditRoadObjectWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditRoadObjectWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\EditRoadObjectWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T14:13:02.504Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "EditSpecialistWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJUAAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T13:30:37.016Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "AppStyles.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Styles\\AppStyles.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Styles\\AppStyles.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Styles\\AppStyles.xaml",
-              "RelativeToolTip": "RoadMark\\Styles\\AppStyles.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:17:40.552Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "AddMarkingTypeWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T13:52:59.343Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "EditMarkingTypeWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
-              "RelativeToolTip": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
-              "ViewState": "AQIAAEgAAAAAAAAAAAAwwG0AAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T13:54:00.682Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "EditSpecialistWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditSpecialistWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\EditSpecialistWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T13:29:08.709Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "EditWorkTaskWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditWorkTaskWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\EditWorkTaskWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T14:24:39.147Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 29,
               "Title": "LoginWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\LoginWindow.xaml.cs",
               "RelativeDocumentMoniker": "RoadMark\\Windows\\LoginWindow.xaml.cs",
@@ -655,7 +325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 30,
               "Title": "ReportsPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReportsPage.xaml.cs",
               "RelativeDocumentMoniker": "RoadMark\\Pages\\ReportsPage.xaml.cs",
@@ -667,31 +337,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 32,
               "Title": "DashboardPage.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml",
               "RelativeDocumentMoniker": "RoadMark\\Pages\\DashboardPage.xaml",
               "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml",
               "RelativeToolTip": "RoadMark\\Pages\\DashboardPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:19:54.026Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-27T12:19:54.026Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 33,
               "Title": "AddWorkTaskWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml",
               "RelativeDocumentMoniker": "RoadMark\\Windows\\AddWorkTaskWindow.xaml",
               "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddWorkTaskWindow.xaml",
               "RelativeToolTip": "RoadMark\\Windows\\AddWorkTaskWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-29T14:23:44.163Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-29T14:23:44.163Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 41,
               "Title": "Specialist.cs",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Models\\Specialist.cs",
               "RelativeDocumentMoniker": "RoadMark\\Models\\Specialist.cs",
@@ -703,19 +371,331 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "RoadObjectsPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Pages\\RoadObjectsPage.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\RoadObjectsPage.xaml",
-              "RelativeToolTip": "RoadMark\\Pages\\RoadObjectsPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:20:30.183Z",
-              "EditorCaption": ""
+              "DocumentIndex": 9,
+              "Title": "SpecialistPartial.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\SpecialistPartial.cs",
+              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\SpecialistPartial.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\SpecialistPartial.cs",
+              "RelativeToolTip": "RoadMark\\PartialClasses\\SpecialistPartial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:37:00.196Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 10,
+              "Title": "RoadObjectPartial.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\RoadObjectPartial.cs",
+              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\RoadObjectPartial.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\RoadObjectPartial.cs",
+              "RelativeToolTip": "RoadMark\\PartialClasses\\RoadObjectPartial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:07:25.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwCIAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:17:58.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddRoadObjectWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddRoadObjectWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\AddRoadObjectWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T14:10:15.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditWorkTaskWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\EditWorkTaskWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAALAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:24:58.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MessageHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\MessageHelper.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Helpers\\MessageHelper.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\MessageHelper.cs",
+              "RelativeToolTip": "RoadMark\\Helpers\\MessageHelper.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwDEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:26:30.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Images\\logo.png",
+              "RelativeDocumentMoniker": "RoadMark\\Images\\logo.png",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Images\\logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "RelativeToolTip": "RoadMark\\Images\\logo.png - PNG [1254x1254, 24-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-29T22:53:27.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AddMarkingTypeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:53:17.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:16:58.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ValidationHelperTests.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark.Tests\\ValidationHelperTests.cs",
+              "RelativeDocumentMoniker": "RoadMark.Tests\\ValidationHelperTests.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark.Tests\\ValidationHelperTests.cs",
+              "RelativeToolTip": "RoadMark.Tests\\ValidationHelperTests.cs",
+              "ViewState": "AQIAANUBAAAAAAAAAAAkwPwBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:46:09.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditMarkingTypeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T13:53:43.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WorkTaskPartial.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\WorkTaskPartial.cs",
+              "RelativeDocumentMoniker": "RoadMark\\PartialClasses\\WorkTaskPartial.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\PartialClasses\\WorkTaskPartial.cs",
+              "RelativeToolTip": "RoadMark\\PartialClasses\\WorkTaskPartial.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAqwCsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:22:10.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReportsPage.xaml",
+              "RelativeToolTip": "RoadMark\\Pages\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:21:46.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Helpers\\ValidationHelper.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Helpers\\ValidationHelper.cs",
+              "RelativeToolTip": "RoadMark\\Helpers\\ValidationHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:26:17.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AddRoadObjectWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\AddRoadObjectWindow.xaml.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAgwDYAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:10:48.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Pages\\DashboardPage.xaml.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAmwE8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:29:08.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditRoadObjectWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\EditRoadObjectWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:13:19.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoadMarkModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Models\\RoadMarkModel.edmx",
+              "RelativeDocumentMoniker": "RoadMark\\Models\\RoadMarkModel.edmx",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Models\\RoadMarkModel.edmx [Diagram1]",
+              "RelativeToolTip": "RoadMark\\Models\\RoadMarkModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-27T12:28:57.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReferencesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReferencesPage.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml",
+              "RelativeToolTip": "RoadMark\\Pages\\ReferencesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:22:00.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReferencesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Pages\\ReferencesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Pages\\ReferencesPage.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Pages\\ReferencesPage.xaml.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAqwFAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:52:20.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
+              "ToolTip": "C:\\Users\\Benedict\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\2b0ec97cbc55040d747972dd9d1d06414ec5c3f9b730fc9979aa47e4498a1c0b\\NavigationService.cs",
+              "ViewState": "AQIAAFEEAAAAAAAAAAAgwF8EAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:30:13.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EditRoadObjectWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditRoadObjectWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditRoadObjectWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\EditRoadObjectWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T14:13:02.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditSpecialistWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\EditSpecialistWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:30:37.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Styles\\AppStyles.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Styles\\AppStyles.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Styles\\AppStyles.xaml",
+              "RelativeToolTip": "RoadMark\\Styles\\AppStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-27T12:17:40.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AddMarkingTypeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\AddMarkingTypeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T13:52:59.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EditMarkingTypeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
+              "RelativeToolTip": "RoadMark\\Windows\\EditMarkingTypeWindow.xaml.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAwwG0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:54:00.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EditSpecialistWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditSpecialistWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditSpecialistWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\EditSpecialistWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T13:29:08.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditWorkTaskWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml",
+              "RelativeDocumentMoniker": "RoadMark\\Windows\\EditWorkTaskWindow.xaml",
+              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\EditWorkTaskWindow.xaml",
+              "RelativeToolTip": "RoadMark\\Windows\\EditWorkTaskWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T14:24:39.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
               "Title": "App.config",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\App.config",
               "RelativeDocumentMoniker": "RoadMark\\App.config",
@@ -727,19 +707,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 44,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\App.xaml",
               "RelativeDocumentMoniker": "RoadMark\\App.xaml",
               "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\App.xaml",
               "RelativeToolTip": "RoadMark\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:16:50.499Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-27T12:16:50.499Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 40,
               "Title": "LoginWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\LoginWindow.xaml",
               "RelativeDocumentMoniker": "RoadMark\\Windows\\LoginWindow.xaml",
@@ -750,18 +729,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "AddSpecialistWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddSpecialistWindow.xaml",
-              "RelativeDocumentMoniker": "RoadMark\\Windows\\AddSpecialistWindow.xaml",
-              "ToolTip": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\Windows\\AddSpecialistWindow.xaml",
-              "RelativeToolTip": "RoadMark\\Windows\\AddSpecialistWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-04-27T12:48:34.667Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 45,
               "Title": "packages.config",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\packages.config",
               "RelativeDocumentMoniker": "RoadMark\\packages.config",
@@ -773,7 +741,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 46,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\MainWindow.xaml",
               "RelativeDocumentMoniker": "RoadMark\\MainWindow.xaml",
@@ -784,7 +752,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 47,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Benedict\\source\\repos\\RoadMark\\RoadMark\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "RoadMark\\MainWindow.xaml.cs",

@@ -10,11 +10,11 @@ none
 false
 DEBUG;TRACE
 C:\Users\Benedict\source\repos\RoadMark\RoadMark\App.xaml
-17712278127
+161370203568
 21905846083
-39-1564245971
+38-1052258848
 41-1334070042
-Pages\DashboardPage.xaml;Pages\ReferencesPage.xaml;Pages\ReportsPage.xaml;Pages\RoadObjectsPage.xaml;Pages\SpecialistsPage.xaml;Pages\WorkTasksPage.xaml;Styles\AppStyles.xaml;Windows\AddMarkingTypeWindow.xaml;Windows\AddRoadObjectWindow.xaml;Windows\AddSpecialistWindow.xaml;Windows\AddWorkTaskWindow.xaml;Windows\EditMarkingTypeWindow.xaml;Windows\EditRoadObjectWindow.xaml;Windows\EditSpecialistWindow.xaml;Windows\EditWorkTaskWindow.xaml;Windows\LoginWindow.xaml;Windows\MainWindow.xaml;
+Pages\DashboardPage.xaml;Pages\ReferencesPage.xaml;Pages\ReportsPage.xaml;Pages\RoadObjectsPage.xaml;Pages\SpecialistsPage.xaml;Pages\WorkTasksPage.xaml;Styles\AppStyles.xaml;Windows\AddMarkingTypeWindow.xaml;Windows\AddRoadObjectWindow.xaml;Windows\AddWorkTaskWindow.xaml;Windows\EditMarkingTypeWindow.xaml;Windows\EditRoadObjectWindow.xaml;Windows\EditSpecialistWindow.xaml;Windows\EditWorkTaskWindow.xaml;Windows\LoginWindow.xaml;Windows\MainWindow.xaml;
 
 False
 

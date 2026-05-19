@@ -188,63 +188,6 @@ namespace RoadMark.Pages
             }
         }
 
-        private void DeleteRoadObjectButton_Click(object sender, RoutedEventArgs e)
-        {
-            Button button = sender as Button;
-
-            if (button == null)
-                return;
-
-            RoadObject selectedObject = button.DataContext as RoadObject;
-
-            if (selectedObject == null)
-            {
-                MessageHelper.ShowError("Не удалось определить выбранный объект.");
-                return;
-            }
-
-            bool confirmed = MessageHelper.ShowConfirm(
-                "Вы действительно хотите удалить объект?\n\n" +
-                selectedObject.ObjectName);
-
-            if (!confirmed)
-                return;
-
-            try
-            {
-                using (var db = new RoadMarkingManagementEntities())
-                {
-                    bool isUsed = db.WorkTasks
-                        .Any(t => t.RoadObjectID == selectedObject.ID);
-
-                    if (isUsed)
-                    {
-                        MessageHelper.ShowError(
-                            "Нельзя удалить объект, потому что по нему уже созданы задания.\n\n" +
-                            "Это необходимо для сохранения истории работ и корректности отчётов.");
-                        return;
-                    }
-
-                    var roadObject = db.RoadObjects
-                        .FirstOrDefault(o => o.ID == selectedObject.ID);
-
-                    if (roadObject == null)
-                    {
-                        MessageHelper.ShowError("Объект не найден.");
-                        return;
-                    }
-
-                    db.RoadObjects.Remove(roadObject);
-                    db.SaveChanges();
-                }
-
-                MessageHelper.ShowInfo("Объект успешно удалён.");
-                LoadRoadObjects();
-            }
-            catch (Exception ex)
-            {
-                MessageHelper.ShowError("Ошибка удаления объекта:\n" + ex.Message);
-            }
-        }
+       
     }
 }
